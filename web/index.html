@@ -1,0 +1,62 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05261E"><meta name="description" content="СТУДШЕФ — готовь, учись, делись.">
+  <title>СТУДШЕФ — вкусные решения для студенческой жизни</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="/static/assets/studshef_emblem.png" alt="Эмблема СТУДШЕФ"><span><b>СТУДШЕФ</b><small>ГОТОВЬ. УЧИСЬ. ДЕЛИСЬ.</small></span></a>
+    <nav class="desktop-nav"><a href="#home">Главная</a><a href="#recipes">Рецепты</a><a href="#planner">Планировщик</a><a href="#community">Сообщество</a></nav>
+    <button class="login" data-action="profile">Войти</button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ТВОЯ КУХНЯ · STUDENT EDITION</p>
+        <h1>Вкусные решения<br>для <em>студенческой жизни!</em></h1>
+        <p class="hero-text">Рецепты, планирование, покупки и общение в одном месте.</p>
+        <div class="hero-actions"><button class="gold-button" data-action="full-chef">Начать готовить <span>→</span></button><button class="quiet-button" data-action="recipes">Смотреть рецепты</button></div>
+        <div class="hero-points"><span>✦ Под твой бюджет</span><span>✦ Из того, что есть</span><span>✦ Просто приготовить</span></div>
+      </div>
+      <div class="hero-brand-stamp"><img src="/static/assets/studshef_emblem.png" alt="СТУДШЕФ"></div>
+    </section>
+    <section class="intro-row"><div><p class="eyebrow dark">ТВОЯ КУХНЯ — ТВОИ ПРАВИЛА</p><h2>С чего начнём сегодня?</h2><p>Выбирай инструмент или просто поговори с ИИ-поваром.</p></div><span class="city-pill">⌖ Москва · Student Edition</span></section>
+    <section class="chef-feature" id="chef">
+      <div class="chef-mark">✦ ТВОЙ ИИ-ПОВАР</div><div class="chef-main"><h2>Есть идея? <em>Давай обсудим.</em></h2><p>Расскажи, что есть в холодильнике, или спроси, что приготовить.</p>
+        <form id="chef-form"><input id="chef-prompt" placeholder="Например: что приготовить из картошки и яиц?" autocomplete="off"><button aria-label="Отправить">➜</button></form>
+        <div class="chef-shortcuts"><button data-action="photo">▧ Фото продуктов</button><button data-action="voice">◖ Голосовой вопрос</button><button data-action="full-chef">↗ Открыть ИИ-повара</button></div>
+      </div><div class="chef-orbit"><span>С</span><small>ТВОЙ КУЛИНАРНЫЙ ПОМОЩНИК</small></div>
+    </section>
+    <section class="tools-section" id="recipes"><div class="section-title"><div><p class="eyebrow dark">БЫСТРЫЙ ДОСТУП</p><h2>Моя кухня</h2></div><button class="view-all" data-action="all-tools">Все инструменты →</button></div>
+      <div class="tools-grid">
+        <button class="tool-card featured" data-action="photo"><span class="tool-symbol">▧</span><b>Приготовить по фото</b><small>Покажи продукты — найдём идеи</small><i>↗</i></button>
+        <button class="tool-card" data-action="fridge"><span class="tool-symbol">▤</span><b>Мой холодильник</b><small>Запасы и сроки хранения</small><i>↗</i></button>
+        <button class="tool-card" data-action="recipes"><span class="tool-symbol">▧</span><b>Каталог рецептов</b><small>Вкусно, просто и по карману</small><i>↗</i></button>
+        <button class="tool-card" id="planner" data-action="planner"><span class="tool-symbol">▦</span><b>План питания</b><small>Меню на удобный период</small><i>↗</i></button>
+        <button class="tool-card" data-action="budget"><span class="tool-symbol">₽</span><b>Мой бюджет</b><small>Расходы и стоимость порций</small><i>↗</i></button>
+        <button class="tool-card" data-action="shopping"><span class="tool-symbol">⌑</span><b>Список покупок</b><small>Всё необходимое в одном списке</small><i>↗</i></button>
+        <button class="tool-card" data-action="equipment"><span class="tool-symbol">⌂</span><b>Моё оборудование</b><small>Готовим на том, что есть</small><i>↗</i></button>
+        <button class="tool-card" data-action="history"><span class="tool-symbol">◷</span><b>Кулинарная история</b><small>Любимые блюда и рецепты</small><i>↗</i></button>
+      </div>
+    </section>
+    <section class="bottom-panels"><article class="ideas"><p class="eyebrow dark">ИДЕИ ДЛЯ ТЕБЯ</p><h2>С чего начнём?</h2><button data-question="Предложи недорогой ужин за 15 минут">Недорогой ужин за 15 минут <span>→</span></button><button data-question="Что можно приготовить из продуктов, которые скоро испортятся?">Использовать продукты из холодильника <span>→</span></button><button data-question="Составь меню на три дня с небольшим бюджетом">Меню на несколько дней <span>→</span></button></article>
+      <article class="community" id="community"><p class="eyebrow">СТУДЕНЧЕСКОЕ СООБЩЕСТВО</p><h2>Готовь. Делись.<br>Вдохновляйся.</h2><p>Публикуй свои блюда, находи рецепты других студентов и обменивайся идеями.</p><button data-action="community">Открыть сообщество →</button></article></section>
+  </main>
+  <nav class="mobile-nav"><button class="active" data-action="home">⌂<small>Главная</small></button><button data-action="full-chef">✦<small>ИИ-повар</small></button><button data-action="recipes">▤<small>Рецепты</small></button><button data-action="community">◎<small>Сообщество</small></button><button data-action="profile">○<small>Профиль</small></button></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const toast=document.getElementById('toast');let timer;function notify(t){toast.textContent=t;toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),3000)}
+const notices={photo:'Загрузка и распознавание фото подключаются следующим этапом.',voice:'Голосовой ввод подключим вместе с ИИ-поваром.', 'full-chef':'Полноценная вкладка ИИ-повара — следующий этап разработки.',fridge:'Холодильник подключим к базе данных.',recipes:'Каталог рецептов готовим к наполнению.',planner:'Планировщик питания будет связан с рецептами и бюджетом.',budget:'Учёт бюджета подключим к профилю и покупкам.',shopping:'Список покупок будет формироваться из выбранного меню.',equipment:'Настройки оборудования появятся в профиле кухни.',history:'История будет сохраняться после подключения базы данных.',community:'Сообщество будет реализовано отдельным модулем.',profile:'Профиль и регистрация — следующий этап.', 'all-tools':'Все восемь инструментов представлены на главной.'};
+document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.action;if(a==='home'){window.scrollTo({top:0,behavior:'smooth'});return}notify(notices[a]||'Раздел находится в разработке.')}));
+document.querySelectorAll('[data-question]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('chef-prompt').value=b.dataset.question;document.getElementById('chef').scrollIntoView({behavior:'smooth'});document.getElementById('chef-prompt').focus()}));
+document.getElementById('chef-form').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('chef-prompt').value.trim();notify(v?'Подключение Gemini API будет следующим этапом.':'Сначала напиши вопрос ИИ-повару.')});
+</script>
+</body></html>
+
+
+
+

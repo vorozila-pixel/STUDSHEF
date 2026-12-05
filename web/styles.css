@@ -1,0 +1,1626 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--green:#0b3d2e;--deep:#05261e;--gold:#d4af37;--gold2:#f1d36d;--ivory:#f8f4e9;--paper:#fffdf8;--ink:#102f25;--muted:#78857d;--line:#e7dfcd;--shadow:0 18px 48px rgba(2,28,20,.14)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Manrope,Arial,sans-serif;-webkit-font-smoothing:antialiased}.site-header{height:82px;max-width:1280px;margin:auto;padding:0 34px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e4ddce}.brand{display:flex;align-items:center;gap:12px;color:var(--green);text-decoration:none}.brand img{width:48px;height:48px;object-fit:contain;border-radius:12px}.brand span{display:flex;flex-direction:column;gap:3px}.brand b{font-size:17px;letter-spacing:.1em}.brand small{font-size:8px;letter-spacing:.17em;color:#96792d;font-weight:800}.desktop-nav{display:flex;gap:28px}.desktop-nav a{text-decoration:none;color:#43564b;font-size:12px;font-weight:700}.desktop-nav a:hover{color:#9a7825}.login{border:1px solid var(--gold);border-radius:30px;padding:10px 20px;background:transparent;color:var(--green);font:700 11px Manrope;cursor:pointer}main{max-width:1280px;margin:auto;padding:24px 34px 110px}.hero{position:relative;overflow:hidden;min-height:440px;border-radius:24px;background:radial-gradient(ellipse at 74% 45%,#164d37 0%,transparent 38%),linear-gradient(112deg,#031b14 0%,#05291f 55%,#0b3828 100%);border:1px solid rgba(212,175,55,.55);box-shadow:var(--shadow);display:flex;align-items:center;padding:54px 58px;color:var(--ivory)}.hero:after{content:"";position:absolute;inset:12px;border:1px solid rgba(220,190,105,.13);border-radius:17px;pointer-events:none}.hero-copy{position:relative;z-index:2;max-width:610px}.eyebrow{margin:0 0 14px;color:#e3c66e;font-size:9px;font-weight:800;letter-spacing:.2em}.eyebrow.dark{color:#a48742}.hero h1{margin:0;font-size:clamp(34px,4.4vw,56px);line-height:1.12;letter-spacing:-.045em}.hero h1 em{font-family:'Playfair Display',serif;color:#e7c75f;font-weight:600}.hero-text{font-size:16px;line-height:1.65;color:#d2ddd3;margin:18px 0 24px}.hero-actions{display:flex;align-items:center;gap:20px}.gold-button{border:0;border-radius:30px;background:linear-gradient(110deg,#e4c35d,#f5d977);padding:14px 24px;color:#112d22;font:800 13px Manrope;box-shadow:0 7px 20px #0004;cursor:pointer}.gold-button span{margin-left:16px;font-size:18px}.quiet-button{border:0;background:transparent;color:#e7dfc6;font:700 11px Manrope;cursor:pointer}.hero-points{display:flex;flex-wrap:wrap;gap:19px;margin-top:28px;color:#c7d5c9;font-size:10px}.hero-visual{position:absolute;z-index:1;width:54%;height:100%;right:-1%;top:0;display:grid;place-items:center;opacity:.97}.hero-visual img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 20px 25px #0008)}.hero-brand-stamp{display:none}.intro-row{display:flex;justify-content:space-between;align-items:end;margin:46px 0 18px}.intro-row h2,.section-title h2,.ideas h2{margin:0;color:var(--green);font-size:26px;letter-spacing:-.04em}.intro-row p:not(.eyebrow){margin:8px 0 0;color:var(--muted);font-size:12px}.city-pill{border:1px solid var(--line);border-radius:30px;padding:10px 15px;color:#7b806e;background:#fffaf0;font-size:10px}.chef-feature{position:relative;overflow:hidden;border-radius:20px;padding:30px 36px;background:linear-gradient(110deg,#0b3d2e,#05261e);color:var(--ivory);border:1px solid #c8a74e;box-shadow:0 12px 30px #173c2c18}.chef-mark{font-size:9px;font-weight:800;letter-spacing:.18em;color:#e8cc72}.chef-main{max-width:680px;position:relative;z-index:2}.chef-main h2{font-size:29px;margin:12px 0 7px}.chef-main h2 em{font-family:'Playfair Display',serif;color:#e7c96e}.chef-main p{font-size:12px;color:#d0ddd3;margin:0 0 16px}.chef-main form{display:flex;max-width:650px;padding:5px 6px 5px 16px;background:#fffdf8;border-radius:12px}.chef-main input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:12px Manrope;padding:10px;color:var(--ink)}.chef-main form button{width:42px;border:0;border-radius:9px;background:var(--gold2);font-size:21px;color:var(--deep);cursor:pointer}.chef-shortcuts{display:flex;flex-wrap:wrap;gap:19px;margin-top:15px}.chef-shortcuts button{border:0;background:none;color:#e2e9dc;font:700 10px Manrope;cursor:pointer}.chef-shortcuts button:hover{color:#f4d46b}.chef-orbit{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:185px;height:185px;border:1px solid #d7b65377;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:0 0 0 15px #d7b6530c,0 0 0 38px #d7b65308}.chef-orbit:before,.chef-orbit:after{content:"";position:absolute;width:230px;height:130px;border:1px solid #d7b65344;border-radius:50%;transform:rotate(35deg)}.chef-orbit:after{transform:rotate(-38deg);width:260px;height:150px}.chef-orbit span{font-family:'Playfair Display',serif;color:#e8ca70;font-size:58px}.chef-orbit small{font-size:7px;letter-spacing:.14em;color:#b8c8b6}.tools-section{margin-top:42px}.section-title{display:flex;align-items:end;justify-content:space-between;margin-bottom:17px}.view-all{border:0;background:none;color:#92762f;font:800 11px Manrope;cursor:pointer}.tools-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.tool-card{position:relative;min-height:142px;padding:18px;text-align:left;border:1px solid var(--line);border-radius:15px;background:var(--paper);display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 5px 18px #183c2b08;cursor:pointer;transition:.18s}.tool-card:hover{transform:translateY(-3px);border-color:#c9ad5e;box-shadow:var(--shadow)}.tool-card.featured{background:linear-gradient(145deg,#fffdf7,#f0e8d3);border-color:#d6c38d}.tool-symbol{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eaf0e9;color:var(--green);font-size:19px;margin-bottom:12px}.featured .tool-symbol{background:#e9dfbd;color:#9b7726}.tool-card b{font-size:12px;color:var(--green)}.tool-card small{font-size:9px;color:#818c82;margin-top:5px}.tool-card i{position:absolute;right:16px;top:16px;color:#a88a3e;font-style:normal}.bottom-panels{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;margin-top:28px}.ideas,.community{padding:23px;border:1px solid var(--line);border-radius:17px;background:#fffdf8}.ideas h2{font-size:20px;margin-bottom:10px}.ideas button{width:100%;display:flex;justify-content:space-between;padding:12px 0;border:0;border-top:1px solid #eee8dc;background:none;text-align:left;color:#465b4e;font:600 10px Manrope;cursor:pointer}.ideas button span{color:#aa8735}.community{background:linear-gradient(130deg,#0b3d2e,#05261e);color:var(--ivory);border-color:#b99a4c}.community h2{font-family:'Playfair Display',serif;font-size:25px;line-height:1.2;margin:0 0 9px}.community p:not(.eyebrow){font-size:11px;line-height:1.6;color:#d0dbd0;max-width:340px}.community button{margin-top:8px;padding:10px 14px;border:1px solid #d4b85d;border-radius:9px;background:transparent;color:#f1d779;font:700 10px Manrope;cursor:pointer}.mobile-nav{display:none}.toast{position:fixed;z-index:20;left:50%;bottom:24px;transform:translate(-50%,15px);max-width:calc(100% - 32px);padding:12px 17px;border-radius:12px;background:#123c2d;color:#fffdf6;font-size:11px;opacity:0;pointer-events:none;transition:.2s;box-shadow:0 8px 25px #0003}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.site-header{padding:0 22px}.desktop-nav{gap:15px}.hero{padding:42px 34px;min-height:390px}.hero-visual{right:-10%;width:58%;opacity:.72}.chef-orbit{right:4%;opacity:.55}.tools-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.site-header{height:70px;padding:0 15px}.brand img{width:40px;height:40px}.brand b{font-size:14px}.brand small{font-size:6px}.desktop-nav{display:none}.login{padding:8px 13px;font-size:10px}main{padding:14px 14px 100px}.hero{min-height:510px;padding:30px 23px 210px;border-radius:19px;align-items:flex-start}.hero h1{font-size:36px}.hero-text{font-size:13px}.hero-visual{width:100%;height:250px;right:-5%;top:auto;bottom:-10px;opacity:.9}.hero-points{gap:10px;font-size:8px}.intro-row{margin:31px 2px 15px;display:block}.intro-row h2{font-size:22px}.intro-row p:not(.eyebrow){font-size:11px}.city-pill{display:inline-block;margin-top:12px}.chef-feature{padding:23px 18px;border-radius:17px}.chef-main h2{font-size:24px}.chef-main p{font-size:10px;line-height:1.6;max-width:300px}.chef-orbit{right:-60px;top:65%;opacity:.16}.chef-shortcuts{gap:12px}.chef-shortcuts button{font-size:8px}.tools-section{margin-top:31px}.section-title h2{font-size:21px}.tools-grid{gap:9px}.tool-card{min-height:128px;padding:14px 12px}.tool-card b{font-size:10px}.tool-card small{font-size:8px}.bottom-panels{grid-template-columns:1fr;gap:10px;margin-top:20px}.ideas,.community{padding:18px}.mobile-nav{position:fixed;z-index:15;bottom:0;left:0;right:0;height:67px;padding:6px 8px max(6px,env(safe-area-inset-bottom));display:flex;justify-content:space-around;align-items:center;background:#fffdf8f2;border-top:1px solid var(--line);box-shadow:0 -7px 24px #173c2c12;backdrop-filter:blur(12px)}.mobile-nav button{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:3px;color:#89948a;font:20px Manrope;min-width:48px}.mobile-nav button small{font:600 7px Manrope}.mobile-nav button.active{color:#a27e2c}}
+
+/* v0.4 premium food photography refinement */
+.hero{min-height:500px;padding:58px 58px;border-radius:26px;background:radial-gradient(ellipse at 78% 45%,#174a34 0%,transparent 42%),linear-gradient(110deg,#031b14 0%,#05291f 53%,#0a3526 100%);}
+.hero-copy{max-width:54%;}
+.hero h1{font-size:clamp(36px,4.1vw,58px);}
+.hero-visual{width:59%;height:100%;right:-1%;top:0;opacity:1;display:block;overflow:hidden;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 15%,#000 33%);}
+.hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center center;filter:brightness(.92) saturate(1.08);}
+.hero:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(3,27,20,.12) 0%,rgba(3,27,20,0) 48%,rgba(3,27,20,.08) 100%);pointer-events:none;}
+.gold-button{padding:16px 28px;font-size:14px;background:linear-gradient(110deg,#e8bd3e,#ffe58a 52%,#d9a91f);box-shadow:0 8px 24px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.55);}
+.quiet-button{border:1px solid rgba(238,211,117,.7);border-radius:28px;padding:13px 18px;}
+@media(max-width:900px){.hero{min-height:430px;padding:42px 34px}.hero-copy{max-width:58%}.hero-visual{width:60%;right:-8%;}}
+@media(max-width:620px){.hero{min-height:540px;padding:30px 23px 235px}.hero-copy{max-width:100%}.hero-visual{width:110%;height:270px;right:-8%;top:auto;bottom:-5px;mask-image:linear-gradient(to bottom,transparent 0%,#000 18%);}.hero h1{font-size:36px}.hero-actions{gap:10px;flex-wrap:wrap}.quiet-button{padding:11px 13px}.hero-points{position:relative;z-index:2}}
+
+/* v0.4.1: show the complete hero photograph without cropping */
+.hero-visual{right:0;width:59%;height:100%;overflow:visible;mask-image:none;-webkit-mask-image:none;display:flex;align-items:center;justify-content:flex-end;}
+.hero-visual img{width:100%;height:100%;object-fit:contain;object-position:right center;}
+@media(max-width:900px){.hero-visual{right:0;width:60%;mask-image:none;-webkit-mask-image:none;}}
+@media(max-width:620px){.hero-visual{width:100%;height:270px;right:0;bottom:0;top:auto;mask-image:none;-webkit-mask-image:none;justify-content:center;}.hero-visual img{object-fit:contain;object-position:center center;}}
+
+
+/* v0.6 — reference-led hero: photo is the continuous banner background */
+.site-header {
+  max-width: 100%;
+  height: 88px;
+  padding-left: max(34px, calc((100% - 1280px) / 2 + 34px));
+  padding-right: max(34px, calc((100% - 1280px) / 2 + 34px));
+  background: #031b14;
+  border-bottom: 1px solid rgba(218, 190, 105, .28);
+}
+.site-header .brand { color: #f8f4e9; }
+.site-header .brand small { color: #e0c36a; }
+.desktop-nav a { color: #f0ead9; }
+.desktop-nav a:hover { color: #f1d36d; }
+.login {
+  color: #f8f4e9;
+  border-color: #d4af37;
+  background: rgba(3, 27, 20, .45);
+}
+main {
+  max-width: 100%;
+  padding: 24px max(34px, calc((100% - 1280px) / 2 + 34px)) 110px;
+}
+.hero {
+  min-height: 500px;
+  padding: 58px 58px;
+  border-radius: 24px;
+  background-color: #031b14;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(2, 18, 13, .98) 0%,
+      rgba(2, 18, 13, .94) 24%,
+      rgba(2, 18, 13, .82) 39%,
+      rgba(2, 18, 13, .52) 53%,
+      rgba(2, 18, 13, .12) 72%,
+      rgba(2, 18, 13, .02) 100%
+    ),
+    url("/static/assets/hero-food.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+.hero-copy {
+  max-width: 610px;
+  width: 52%;
+}
+.hero h1 { text-shadow: 0 2px 12px rgba(0,0,0,.18); }
+.hero-text { color: #e0e8df; text-shadow: 0 1px 8px rgba(0,0,0,.28); }
+.hero-visual { display: none !important; }
+.hero:before { content: none !important; }
+.hero:after { z-index: 2; }
+.hero-copy { z-index: 3; }
+@media (max-width: 900px) {
+  .site-header { padding-left: 22px; padding-right: 22px; }
+  main { padding-left: 22px; padding-right: 22px; }
+  .hero {
+    background-position: 58% center;
+    background-image:
+      linear-gradient(90deg, rgba(2,18,13,.97) 0%, rgba(2,18,13,.88) 35%, rgba(2,18,13,.55) 62%, rgba(2,18,13,.12) 100%),
+      url("/static/assets/hero-food.jpg");
+  }
+  .hero-copy { width: 62%; max-width: 62%; }
+}
+@media (max-width: 620px) {
+  .site-header { height: 70px; padding-left: 15px; padding-right: 15px; }
+  main { padding: 14px 14px 100px; }
+  .hero {
+    min-height: 540px;
+    padding: 30px 23px 235px;
+    background-position: 63% center;
+    background-image:
+      linear-gradient(90deg, rgba(2,18,13,.96) 0%, rgba(2,18,13,.86) 52%, rgba(2,18,13,.48) 100%),
+      url("/static/assets/hero-food.jpg");
+  }
+  .hero-copy { width: 100%; max-width: 100%; }
+}
+
+/* v0.7 — полноширинный баннер по образцу */
+.site-header {
+  width: 100%;
+  max-width: none;
+  height: 88px;
+  margin: 0;
+  padding-left: max(34px, calc((100% - 1280px) / 2 + 34px));
+  padding-right: max(34px, calc((100% - 1280px) / 2 + 34px));
+  background: #031b14;
+  border-bottom: 1px solid rgba(212,175,55,.35);
+}
+
+main {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 110px;
+}
+
+main > .hero {
+  width: 100%;
+  min-height: min(620px, calc(100svh - 88px));
+  margin: 0;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  position: relative;
+  overflow: hidden;
+  background-color: #031b14;
+  background-image:
+    linear-gradient(90deg,
+      rgba(2,18,13,.99) 0%,
+      rgba(2,18,13,.97) 27%,
+      rgba(2,18,13,.88) 42%,
+      rgba(2,18,13,.58) 56%,
+      rgba(2,18,13,.16) 73%,
+      rgba(2,18,13,0) 100%
+    ),
+    url("/static/assets/hero-food.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 58px max(58px, calc((100% - 1280px) / 2 + 58px));
+}
+
+main > .hero .hero-copy {
+  width: 52%;
+  max-width: 640px;
+  z-index: 3;
+}
+
+main > .hero .hero-visual {
+  display: none !important;
+}
+
+main > .hero:before {
+  content: none !important;
+}
+
+main > .hero:after {
+  z-index: 2;
+}
+
+main > .intro-row,
+main > .chef-feature,
+main > .tools-section,
+main > .bottom-panels {
+  width: calc(100% - 68px);
+  max-width: 1212px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 900px) {
+  main > .hero {
+    min-height: 540px;
+    padding: 42px 34px;
+    background-position: 62% center;
+  }
+
+  main > .hero .hero-copy {
+    width: 60%;
+    max-width: 60%;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    height: 70px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  main {
+    padding-bottom: 100px;
+  }
+
+  main > .hero {
+    min-height: 570px;
+    padding: 30px 23px;
+    border-radius: 0;
+    background-position: 65% center;
+    background-image:
+      linear-gradient(90deg,
+        rgba(2,18,13,.98) 0%,
+        rgba(2,18,13,.91) 48%,
+        rgba(2,18,13,.55) 100%
+      ),
+      url("/static/assets/hero-food.jpg");
+  }
+
+  main > .hero .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    align-self: flex-start;
+  }
+
+  main > .intro-row,
+  main > .chef-feature,
+  main > .tools-section,
+  main > .bottom-panels {
+    width: calc(100% - 28px);
+  }
+}
+
+/* конец v0.7 */
+
+/* v0.8 — объединяем шапку и главный баннер */
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  width: 100%;
+  max-width: none;
+  height: 100px;
+  margin: 0;
+  padding-left: max(34px, calc((100% - 1280px) / 2 + 34px));
+  padding-right: max(34px, calc((100% - 1280px) / 2 + 34px));
+  background: transparent;
+  border-bottom: 0;
+}
+
+main {
+  padding: 0 0 110px;
+}
+
+main > .hero {
+  min-height: 100svh;
+  padding-top: 150px;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    height: 88px;
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  main > .hero {
+    min-height: 100svh;
+    padding-top: 130px;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    height: 70px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  main > .hero {
+    min-height: 100svh;
+    padding-top: 105px;
+  }
+}
+
+/* конец v0.8 */
+
+/* v0.9 — финальная настройка шапки и текста */
+.site-header .brand img {
+  width: 56px;
+  height: 56px;
+}
+
+.site-header .brand b {
+  font-size: 19px;
+}
+
+.site-header .brand small {
+  font-size: 9px;
+}
+
+.site-header .desktop-nav {
+  gap: 32px;
+}
+
+.site-header .desktop-nav a {
+  font-size: 14px;
+}
+
+.site-header .login {
+  padding: 12px 23px;
+  font-size: 12px;
+}
+
+main > .hero .hero-copy {
+  transform: translateY(-38px);
+}
+
+@media (max-width: 900px) {
+  .site-header .brand img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .site-header .desktop-nav {
+    gap: 18px;
+  }
+
+  .site-header .desktop-nav a {
+    font-size: 12px;
+  }
+
+  main > .hero .hero-copy {
+    transform: translateY(-20px);
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header .brand img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .site-header .brand b {
+    font-size: 14px;
+  }
+
+  main > .hero .hero-copy {
+    transform: none;
+  }
+}
+
+/* конец v0.9 */
+
+/* v1.0 — убираем внутреннюю рамку вокруг фотографии */
+main > .hero:after {
+  display: none !important;
+  content: none !important;
+}
+
+/* конец v1.0 */
+
+/* v1.1 — сдвигаем логотип и текст влево */
+.site-header .brand {
+  transform: translateX(-40px);
+}
+
+main > .hero .hero-copy {
+  position: relative;
+  left: -50px;
+}
+
+@media (max-width: 900px) {
+  .site-header .brand {
+    transform: translateX(-20px);
+  }
+
+  main > .hero .hero-copy {
+    left: -20px;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header .brand {
+    transform: none;
+  }
+
+  main > .hero .hero-copy {
+    left: 0;
+  }
+}
+
+/* конец v1.1 */
+
+/* v1.2 — дополнительный сдвиг влево */
+.site-header .brand {
+  transform: translateX(-80px);
+}
+
+main > .hero .hero-copy {
+  left: -90px;
+}
+
+/* конец v1.2 */
+
+/* v1.3 — дополнительное смещение элементов */
+.site-header .brand {
+  transform: translateX(-120px);
+}
+
+main > .hero .hero-copy {
+  left: -130px;
+}
+
+/* конец v1.3 */
+
+/* v1.4 — дополнительное смещение на 20px */
+.site-header .brand {
+  transform: translateX(-140px);
+}
+
+main > .hero .hero-copy {
+  left: -150px;
+}
+
+/* конец v1.4 */
+
+/* v1.5 — увеличиваем фирменный блок */
+.site-header .brand img {
+  width: 76px;
+  height: 76px;
+}
+
+.site-header .brand b {
+  font-size: 25px;
+  letter-spacing: .12em;
+}
+
+.site-header .brand small {
+  font-size: 11px;
+  letter-spacing: .19em;
+}
+
+/* конец v1.5 */
+
+/* v1.6 — логотип 100 на 100 */
+.site-header .brand img {
+  width: 100px;
+  height: 100px;
+}
+
+/* конец v1.6 */
+
+/* v1.7 — увеличиваем расстояние между логотипом и названием */
+.site-header .brand {
+  gap: 34px;
+}
+
+/* конец v1.7 */
+
+/* v1.8 — верхний отступ логотипа */
+.site-header .brand img {
+  margin-top: 34px;
+}
+
+/* конец v1.8 */
+
+/* v1.9 — увеличиваем верхний отступ логотипа */
+.site-header .brand img {
+  margin-top: 64px;
+}
+
+/* конец v1.9 */
+
+/* v2.0 — убираем надпись над главным заголовком */
+main > .hero .eyebrow {
+  display: none !important;
+}
+
+/* конец v2.0 */
+
+/* v2.1 — увеличиваем логотип до 150 на 150 */
+.site-header .brand img {
+  width: 150px;
+  height: 150px;
+}
+
+/* конец v2.1 */
+
+/* v2.2 — увеличиваем верхний отступ логотипа */
+.site-header .brand img {
+  margin-top: 94px;
+}
+
+/* конец v2.2 */
+
+/* v2.3 — опускаем текстовый блок на 250px */
+main > .hero .hero-copy {
+  transform: translateY(212px);
+}
+
+/* конец v2.3 */
+
+/* v2.4 — поднимаем текстовый блок на 100px */
+main > .hero .hero-copy {
+  transform: translateY(112px);
+}
+
+/* конец v2.4 */
+
+/* v2.5 — увеличиваем главный заголовок */
+main > .hero .hero-copy h1 {
+  font-size: clamp(44px, 4.8vw, 68px);
+  line-height: 1.12;
+}
+
+/* конец v2.5 */
+
+/* v2.6 — увеличиваем логотип, сохраняя верхний отступ */
+.site-header .brand img {
+  width: 180px;
+  height: 180px;
+  margin-top: 94px;
+}
+
+/* конец v2.6 */
+
+/* v2.7 — поднимаем текстовый блок на 50px */
+main > .hero .hero-copy {
+  transform: translateY(62px);
+}
+
+/* конец v2.7 */
+
+/* v2.8 — дополнительный подъём текста на 30px */
+main > .hero .hero-copy {
+  transform: translateY(32px);
+}
+
+/* конец v2.8 */
+
+/* v2.9 — увеличиваем ширину кнопок */
+main > .hero .gold-button {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+main > .hero .quiet-button {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+/* конец v2.9 */
+
+/* v3.0 — дополнительное увеличение ширины кнопок */
+main > .hero .gold-button {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+main > .hero .quiet-button {
+  padding-left: 42px;
+  padding-right: 42px;
+}
+
+/* конец v3.0 */
+
+/* v3.1 — увеличиваем текст описания */
+main > .hero .hero-text {
+  font-size: 22px;
+  line-height: 1.65;
+}
+
+/* конец v3.1 */
+
+/* v3.1 — увеличиваем текст описания */
+main > .hero .hero-text {
+  font-size: 22px;
+  line-height: 1.65;
+}
+
+/* конец v3.1 */
+
+/* v3.3 — дополнительное увеличение описания */
+main > .hero .hero-text {
+  font-size: 30px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+/* конец v3.3 */
+
+/* v3.4 — увеличиваем ширину кнопок */
+main > .hero .gold-button {
+  padding-left: 75px;
+  padding-right: 75px;
+}
+
+main > .hero .quiet-button {
+  padding-left: 52px;
+  padding-right: 52px;
+}
+
+/* конец v3.4 */
+
+/* v3.5 — одинаковая высота обеих кнопок */
+main > .hero .hero-actions button {
+  min-height: 56px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* конец v3.5 */
+
+/* v3.6 — увеличиваем текст кнопки «Начать готовить» */
+main > .hero .gold-button {
+  font-size: 20px;
+}
+
+/* конец v3.6 */
+
+/* v3.7 — увеличиваем только текст золотой кнопки */
+main > .hero .gold-button {
+  font-size: 24px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+/* конец v3.7 */
+
+/* v3.8 — пропорции золотой кнопки по образцу */
+main > .hero .gold-button {
+  width: 428px;
+  max-width: calc(100vw - 40px);
+  height: 96px;
+  min-height: 96px;
+  padding: 0 28px;
+  border-radius: 999px;
+  box-sizing: border-box;
+  font-size: 34px;
+  line-height: 1;
+}
+
+/* конец v3.8 */
+
+/* v3.9 — уменьшаем высоту золотой кнопки */
+main > .hero .gold-button {
+  height: 72px;
+  min-height: 72px;
+}
+
+/* конец v3.9 */
+
+/* v3.10 — временно скрываем кнопку просмотра рецептов */
+main > .hero .quiet-button {
+  display: none;
+}
+
+/* конец v3.10 */
+
+/* v3.12 — увеличиваем шрифт преимуществ */
+main > .hero .hero-points {
+  font-size: 22px;
+}
+
+/* конец v3.12 */
+
+/* v3.13 — корректируем размер шрифта преимуществ */
+main > .hero .hero-points {
+  font-size: 19px;
+}
+
+/* конец v3.13 */
+
+/* v3.14 — уменьшаем логотип */
+.site-header .brand img {
+  width: 140px;
+  height: 140px;
+}
+
+/* конец v3.14 */
+
+/* v3.15 — увеличиваем и центрируем название бренда */
+.site-header .brand {
+  align-items: center;
+}
+
+.site-header .brand > span {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.site-header .brand b {
+  font-size: 50px;
+}
+
+/* конец v3.15 */
+
+/* v3.16 — опускаем и усиливаем название бренда */
+.site-header .brand b {
+  font-size: 50px;
+  font-weight: 900;
+  transform: translateY(18px);
+}
+
+/* конец v3.16 */
+
+/* v3.17 — дополнительно опускаем название */
+.site-header .brand b {
+  transform: translateY(33px);
+}
+
+/* конец v3.17 */
+
+/* v3.18 — смещаем название бренда влево */
+.site-header .brand b {
+  transform: translate( -20px, 33px);
+}
+
+/* конец v3.18 */
+
+/* v3.19 — максимально жирное начертание названия */
+.site-header .brand b {
+  font-weight: 900;
+  -webkit-text-stroke: 0.7px currentColor;
+}
+
+/* конец v3.19 */
+
+/* v3.20 — шрифт Montserrat Black для названия */
+.site-header .brand b {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 50px;
+  transform: translate(-20px, 33px);
+}
+
+/* конец v3.20 */
+
+/* v3.21 — Manrope ExtraBold для названия */
+.site-header .brand b {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 50px;
+  transform: translate(-20px, 33px);
+}
+
+/* конец v3.21 */
+
+/* v3.22 — опускаем слоган под названием */
+.site-header .brand small {
+  display: block;
+  transform: translateY(33px);
+}
+
+/* конец v3.22 */
+
+/* v3.23 — оформляем слоган с дефисами */
+.site-header .brand small::before {
+  content: "— ";
+}
+
+.site-header .brand small::after {
+  content: " —";
+}
+
+/* конец v3.23 */
+
+/* v3.24 — увеличиваем шрифт слогана */
+.site-header .brand small {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* конец v3.24 */
+
+/* v3.25 — уменьшаем шрифт слогана */
+.site-header .brand small {
+  font-size: 15px;
+}
+
+/* конец v3.25 */
+
+/* v3.26 — смещаем слоган влево */
+.site-header .brand small {
+  transform: translate(-20px, 33px);
+}
+
+/* конец v3.26 */
+
+/* v3.27 — уменьшаем шрифт слогана */
+.site-header .brand small {
+  font-size: 10px;
+}
+
+/* конец v3.27 */
+
+/* v3.28 — слоган по ширине названия */
+.site-header .brand > span {
+  width: max-content;
+}
+
+.site-header .brand small {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-align: center;
+  white-space: nowrap;
+  transform: translate(-20px, 33px);
+}
+
+/* конец v3.28 */
+
+/* v3.29 — делаем стрелку жирнее */
+main > .hero .gold-button span {
+  font-weight: 900;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+/* конец v3.29 */
+
+/* v3.30 — максимально жирная стрелка */
+main > .hero .gold-button span {
+  font-weight: 900;
+  font-size: 1.25em;
+  -webkit-text-stroke: 1.8px currentColor;
+}
+
+/* конец v3.30 */
+
+/* v3.31 — корректируем размер стрелки */
+main > .hero .gold-button span {
+  font-size: 1.1em;
+  font-weight: 900;
+  -webkit-text-stroke: 1.2px currentColor;
+}
+
+/* конец v3.31 */
+
+/* v3.32 — возврат стрелки к варианту v3.29 */
+main > .hero .gold-button span {
+  font-size: 1em;
+  font-weight: 900;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+/* конец v3.32 */
+
+/* v3.32 — возврат стрелки к варианту v3.29 */
+main > .hero .gold-button span {
+  font-size: 1em;
+  font-weight: 900;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+/* конец v3.32 */
+
+/* v3.34 — текст и стрелка в один ряд */
+main > .hero .gold-button {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  gap: 14px;
+}
+
+main > .hero .gold-button span {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* конец v3.34 */
+
+/* v3.35 — возвращаем кнопку рецептов и выравниваем высоту */
+main > .hero .quiet-button {
+  display: inline-flex !important;
+  height: 72px;
+  min-height: 72px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+}
+
+/* конец v3.35 */
+
+/* v3.36 — текст кнопки рецептов в одну строку */
+main > .hero .quiet-button {
+  white-space: nowrap;
+  flex-wrap: nowrap;
+  min-width: max-content;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+/* конец v3.36 */
+
+/* v3.37 — увеличиваем шрифт кнопки рецептов */
+main > .hero .quiet-button {
+  font-size: 22px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* конец v3.37 */
+
+/* v3.38 — увеличиваем кнопку «Войти» */
+.site-header .login {
+  min-height: 60px;
+  padding: 0 36px;
+  font-size: 20px;
+  font-weight: 800;
+  box-sizing: border-box;
+}
+
+/* конец v3.38 */
+
+/* v3.39 — смещаем кнопку «Войти» вправо */
+.site-header .login {
+  transform: translateX(50px);
+}
+
+/* конец v3.39 */
+
+/* v3.40 — дополнительное смещение кнопки «Войти» */
+.site-header .login {
+  transform: translateX(80px);
+}
+
+/* конец v3.40 */
+
+/* v3.41 — усиливаем обводку кнопки «Войти» */
+.site-header .login {
+  border: 3px solid currentColor;
+}
+
+/* конец v3.41 */
+
+/* v3.39 — смещаем кнопку «Войти» вправо */
+.site-header .login {
+  transform: translateX(50px);
+}
+
+/* конец v3.39 */
+
+/* v3.42 — белый цвет слогана */
+.site-header .brand small {
+  color: #FFFFFF;
+}
+
+/* конец v3.42 */
+
+/* v3.43 — дополнительное смещение кнопки «Войти» */
+.site-header .login {
+  transform: translateX(110px);
+}
+
+/* конец v3.43 */
+
+/* v3.44 — затемняем фон верхней панели */
+.site-header {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* конец v3.44 */
+
+/* v3.45 — градиентное затемнение верхней области */
+.site-header {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.48) 0%,
+    rgba(0, 0, 0, 0.32) 40%,
+    rgba(0, 0, 0, 0.12) 70%,
+    transparent 100%
+  );
+}
+
+/* конец v3.45 */
+
+/* v3.46 — затемнение шапки по образцу левой части баннера */
+.site-header {
+  background-color: transparent !important;
+  background-image: linear-gradient(90deg,
+    rgba(2,18,13,.99) 0%,
+    rgba(2,18,13,.97) 27%,
+    rgba(2,18,13,.88) 42%,
+    rgba(2,18,13,.58) 56%,
+    rgba(2,18,13,.16) 73%,
+    rgba(2,18,13,0) 100%
+  ) !important;
+}
+
+/* конец v3.46 */
+
+/* v3.47 — убираем отдельный фон шапки */
+.site-header {
+  background: transparent !important;
+  background-image: none !important;
+  border-bottom: none !important;
+}
+
+/* конец v3.47 */
+
+/* v3.48 — плавное затемнение верхней области без стыка */
+.site-header {
+  overflow: visible;
+  background: transparent !important;
+  position: absolute;
+}
+
+.site-header::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 210px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 18, 13, .58) 0%,
+    rgba(2, 18, 13, .38) 45%,
+    rgba(2, 18, 13, .16) 75%,
+    rgba(2, 18, 13, 0) 100%
+  );
+  pointer-events: none;
+}
+
+.site-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* конец v3.48 */
+
+/* v3.49 — усиливаем затемнение верхней области */
+.site-header::before {
+  height: 240px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 18, 13, .75) 0%,
+    rgba(2, 18, 13, .55) 45%,
+    rgba(2, 18, 13, .25) 75%,
+    rgba(2, 18, 13, 0) 100%
+  );
+}
+
+/* конец v3.49 */
+
+/* v3.50 — более глубокое затемнение верхней области */
+.site-header::before {
+  height: 270px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 18, 13, .88) 0%,
+    rgba(2, 18, 13, .70) 45%,
+    rgba(2, 18, 13, .38) 75%,
+    rgba(2, 18, 13, 0) 100%
+  );
+}
+
+/* конец v3.50 */
+
+/* v3.51 — усиленное затемнение верхней области */
+.site-header::before {
+  height: 290px;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 18, 13, .96) 0%,
+    rgba(2, 18, 13, .82) 45%,
+    rgba(2, 18, 13, .48) 75%,
+    rgba(2, 18, 13, 0) 100%
+  );
+}
+
+/* конец v3.51 */
+
+/* v3.52 — увеличиваем шрифт верхнего меню */
+.site-header .desktop-nav a {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* конец v3.52 */
+
+/* v3.53 — увеличиваем расстояние между пунктами меню */
+.site-header .desktop-nav {
+  gap: 45px;
+}
+
+/* конец v3.53 */
+
+/* v3.54 — смещаем верхнее меню вправо */
+.site-header .desktop-nav {
+  transform: translateX(30px);
+}
+
+/* конец v3.54 */
+
+/* v3.55 — дополнительное смещение меню вправо */
+.site-header .desktop-nav {
+  transform: translateX(50px);
+}
+
+/* конец v3.55 */
+
+/* v3.56 — заголовок поверх затемнения */
+.hero-copy {
+    position: relative;
+    z-index: 30;
+}
+
+
+/* v3.57 — текст баннера поверх слоя шапки */
+main > .hero {
+    isolation: isolate;
+}
+
+main > .hero .hero-copy {
+    position: relative;
+    z-index: 100;
+}
+
+
+/* v3.58 — ограничиваем затемнение областью шапки */
+.site-header::before {
+    height: 100px !important;
+}
+
+
+/* v3.59 — плавное затемнение под всей шапкой */
+.site-header::before {
+    height: 290px !important;
+    background: linear-gradient(
+        180deg,
+        rgba(2, 18, 13, .96) 0%,
+        rgba(2, 18, 13, .75) 35%,
+        rgba(2, 18, 13, .35) 65%,
+        rgba(2, 18, 13, 0) 100%
+    ) !important;
+}
+
+
+/* v3.60 — уменьшаем высоту верхнего затемнения */
+.site-header::before {
+    height: 190px !important;
+}
+
+
+/* v3.61 — высота затемнения 250 px */
+.site-header::before {
+    height: 250px !important;
+}
+
+
+/* v3.62 — выводим текст шапки поверх затемнения */
+.site-header .brand,
+.site-header .desktop-nav,
+.site-header .login {
+    position: relative !important;
+    z-index: 10 !important;
+}
+
+
+/* v3.63 — немного усиливаем затемнение */
+.site-header::before {
+    background: linear-gradient(
+        180deg,
+        rgba(2, 18, 13, 1) 0%,
+        rgba(2, 18, 13, .82) 35%,
+        rgba(2, 18, 13, .42) 65%,
+        rgba(2, 18, 13, 0) 100%
+    ) !important;
+}
+
+
+/* v3.64 — ещё более тёмный верхний градиент */
+.site-header::before {
+    background: linear-gradient(
+        180deg,
+        rgba(1, 12, 9, 1) 0%,
+        rgba(1, 12, 9, .90) 35%,
+        rgba(1, 12, 9, .52) 65%,
+        rgba(1, 12, 9, 0) 100%
+    ) !important;
+}
+
+
+/* v3.65 — затемнение 220 px, более глубокий оттенок */
+.site-header::before {
+    height: 220px !important;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 9, 6, 1) 0%,
+        rgba(0, 9, 6, .94) 35%,
+        rgba(0, 9, 6, .58) 65%,
+        rgba(0, 9, 6, 0) 100%
+    ) !important;
+}
+
+
+/* v3.66 — высота затемнения 230 px */
+.site-header::before {
+    height: 230px !important;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 9, 6, 1) 0%,
+        rgba(0, 9, 6, .94) 35%,
+        rgba(0, 9, 6, .58) 65%,
+        rgba(0, 9, 6, 0) 100%
+    ) !important;
+}
+
+
+/* v3.67 — закрепляем шапку при прокрутке */
+.site-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 1000 !important;
+}
+
+
+/* v3.68 — уменьшаем высоту плавного градиента */
+.site-header::before {
+    height: 150px !important;
+}
+
+
+/* v3.69 — единый тёмный фон сайта */
+body {
+    background: #031b14 !important;
+    color: #f8f4e9 !important;
+}
+
+main {
+    background: #031b14 !important;
+}
+
+.intro-row h2,
+.section-title h2,
+.ideas h2 {
+    color: #f1d36d !important;
+}
+
+.intro-row p:not(.eyebrow) {
+    color: #bdcbbf !important;
+}
+
+.city-pill {
+    background: #0b3024 !important;
+    color: #e3d39c !important;
+    border-color: rgba(212,175,55,.35) !important;
+}
+
+.tool-card,
+.ideas {
+    background: #0b3024 !important;
+    border-color: rgba(212,175,55,.3) !important;
+}
+
+.tool-card b,
+.ideas button {
+    color: #f2ead5 !important;
+}
+
+.tool-card small {
+    color: #b9c9bd !important;
+}
+
+.tool-symbol {
+    background: #174735 !important;
+    color: #f1d36d !important;
+}
+
+.mobile-nav {
+    background: #031b14 !important;
+    border-color: rgba(212,175,55,.3) !important;
+}
+
+.mobile-nav button {
+    color: #bdcbbf !important;
+}
+
+
+/* v3.70 — убираем горизонтальное разделение */
+.site-header,
+.site-header::before {
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+
+/* v3.71 — убираем золотистую линию между верхом и фоном */
+.site-header {
+    border: none !important;
+    outline: none !important;
+}
+
+.site-header::before {
+    border: none !important;
+    outline: none !important;
+}
+
+main > .hero {
+    border: none !important;
+    outline: none !important;
+}
+
+
+/* v3.72 — единый цвет фона по образцу */
+html,
+body,
+main {
+    background: #06110D !important;
+}
+
+
+/* v3.73 — плавное растворение изображения в тёмном фоне */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 260px;
+    z-index: 900;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(6, 17, 13, 0) 0%,
+        rgba(6, 17, 13, .15) 25%,
+        rgba(6, 17, 13, .55) 55%,
+        rgba(6, 17, 13, .88) 80%,
+        #06110D 100%
+    );
+}
+
+
+/* v3.74 — отменяем последнее затемнение */
+body::before {
+    content: none !important;
+    display: none !important;
+}
+
+
+/* v3.74 — отменяем последнее затемнение */
+body::before {
+    content: none !important;
+    display: none !important;
+}
+
+
+/* v3.75 — плавный переход нижнего края баннера в фон */
+main > .hero {
+    position: relative;
+    isolation: isolate;
+}
+
+main > .hero::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 180px;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(6, 17, 13, 0) 0%,
+        rgba(6, 17, 13, .25) 35%,
+        rgba(6, 17, 13, .70) 72%,
+        #06110D 100%
+    );
+}
+
+main > .hero .hero-copy {
+    z-index: 3 !important;
+}
+
+
+/* v3.76 — включаем градиент нижнего края баннера */
+main > .hero::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 2 !important;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 240px !important;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(6, 17, 13, 0) 0%,
+        rgba(6, 17, 13, .18) 30%,
+        rgba(6, 17, 13, .55) 65%,
+        rgba(6, 17, 13, .88) 85%,
+        #06110D 100%
+    ) !important;
+}
+
+main > .hero .hero-copy {
+    position: relative;
+    z-index: 3 !important;
+}
+
+
+/* v3.76 — плавный переход нижнего края баннера */
+main > .hero {
+    position: relative;
+}
+
+main > .hero::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 2 !important;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 240px !important;
+    pointer-events: none;
+    background: linear-gradient(
+        to bottom,
+        rgba(6, 17, 13, 0) 0%,
+        rgba(6, 17, 13, .18) 30%,
+        rgba(6, 17, 13, .55) 65%,
+        rgba(6, 17, 13, .88) 85%,
+        #06110D 100%
+    ) !important;
+}
+
+main > .hero .hero-copy {
+    position: relative;
+    z-index: 3 !important;
+}
+
+
+/* v3.77 — плавное растворение верхнего затемнения */
+.site-header::before {
+    height: 420px !important;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 9, 6, .96) 0%,
+        rgba(0, 9, 6, .82) 35%,
+        rgba(0, 9, 6, .48) 60%,
+        rgba(0, 9, 6, .18) 82%,
+        rgba(0, 9, 6, 0) 100%
+    ) !important;
+}
+
+
+/* v3.78 — полностью убираем нижнюю границу затемнения шапки */
+.site-header::before {
+    content: none !important;
+    display: none !important;
+}
+
+.site-header {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* v3.80 — единая светлая тема СТУДШЕФ */
+
+html,
+body,
+main {
+    background: #ffffff !important;
+    color: #24352d !important;
+}
+
+.site-header {
+    background: #ffffff !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.site-header::before,
+.site-header::after,
+body::before {
+    content: none !important;
+    display: none !important;
+}
+
+.site-header .brand,
+.site-header .brand b,
+.desktop-nav a {
+    color: #24352d !important;
+}
+
+.site-header .brand small {
+    color: #a88932 !important;
+}
+
+.site-header .login {
+    background: #ffffff !important;
+    color: #24352d !important;
+    border: 2px solid #c5a64b !important;
+}
+
+main > .hero {
+    background: #ffffff !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+main > .hero::after {
+    content: none !important;
+    display: none !important;
+}
+
+.hero h1,
+.hero-text,
+.hero-points,
+.hero-copy {
+    color: #24352d !important;
+}
+
+.hero h1 em {
+    color: #b3973e !important;
+}
+
+.gold-button {
+    background: linear-gradient(110deg, #e8c85e, #f4df91) !important;
+    color: #24352d !important;
+    border: none !important;
+}
+
+.quiet-button {
+    background: #ffffff !important;
+    color: #24352d !important;
+    border: 1px solid #c5a64b !important;
+}
+
+.intro-row h2,
+.section-title h2,
+.ideas h2,
+.chef-main h2 {
+    color: #24352d !important;
+}
+
+.intro-row p:not(.eyebrow),
+.chef-main p {
+    color: #68766d !important;
+}
+
+.city-pill,
+.tool-card,
+.ideas,
+.community,
+.chef-feature {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #24352d !important;
+    border: 1px solid #e8e2d2 !important;
+    box-shadow: none !important;
+}
+
+.tool-card b,
+.ideas button,
+.community h2,
+.community p:not(.eyebrow),
+.chef-main h2,
+.chef-main p {
+    color: #24352d !important;
+}
+
+.tool-card small {
+    color: #68766d !important;
+}
+
+.tool-symbol {
+    background: #f5f0df !important;
+    color: #a88932 !important;
+}
+
+.chef-mark,
+.eyebrow,
+.eyebrow.dark {
+    color: #a88932 !important;
+}
+
+.chef-orbit {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.chef-orbit span,
+.chef-orbit small {
+    color: #a88932 !important;
+}
+
+.chef-feature .chef-main form {
+    background: #ffffff !important;
+    border: 1px solid #e8e2d2 !important;
+}
+
+.mobile-nav {
+    background: #ffffff !important;
+    background-image: none !important;
+    border-top: 1px solid #e8e2d2 !important;
+    box-shadow: none !important;
+}
+
+.mobile-nav button {
+    color: #68766d !important;
+}
+
+.toast {
+    background: #24352d !important;
+    color: #ffffff !important;
+}
+
