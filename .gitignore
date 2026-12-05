@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+data/*.db
+data/*.sqlite3
+data/food_photos/
+data/openverse_test.jpg
+*.log
+*_backup*
+*.bak
