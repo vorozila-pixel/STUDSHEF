@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
@@ -130,6 +130,32 @@ async def health_check():
         "service": settings.app_name,
         "version": "0.4.0",
     }
+
+
+@app.get("/health/database", tags=["Система"])
+async def database_health_check():
+    """Проверяет доступность базы данных PostgreSQL."""
+
+    try:
+        # Импорт внутри функции: сбой БД не должен мешать запуску API.
+        from app.database import get_connection
+
+        with get_connection() as conn:
+            conn.execute("SELECT 1")
+
+        return {
+            "status": "ok",
+            "database": "connected",
+        }
+
+    except Exception:
+        return JSONResponse(
+            status_code=503,
+            content={
+                "status": "error",
+                "database": "unavailable",
+            },
+        )
 
 
 @app.get("/", tags=["Система"], include_in_schema=False)
